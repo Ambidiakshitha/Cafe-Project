@@ -1,0 +1,295 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inconsolata", monospace;
+
+}
+body,html{
+    height: 100%;
+}
+.Nav-container{
+    background-color: black;
+    color: white;
+    margin-top: 0;
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    font-size: 1.2rem;
+    width: 100%;
+    padding: 15px;
+    z-index: +1;
+}
+.Nav-container>.nav-item{
+    width: 300px;
+    text-align: center;
+    padding: 7px;
+    transition: 0.5s ease;
+
+}
+.nav-item:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+
+}
+.bg-container{
+   height: 80%;
+    /* border: 2px solid; */
+   background-image: url("https://www.w3schools.com/w3images/coffeehouse.jpg");
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   filter: grayscale(50%);
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+}
+.text-container{
+    color: white;
+    font-size: 7rem;
+    line-height: 150px;
+}
+.text-container-2>p{
+    position: absolute;
+    background-color: black;
+    color: white;
+    left: 10px;
+    bottom: 10px;
+    padding: 10px;
+}
+.text-container-3{
+    position: absolute;
+    color: white;
+    right: 10px;
+    bottom: 10px;
+    padding: 10px;
+
+}
+.main-container{
+    justify-content: center;
+    display: flex;
+}
+.main{
+    width: 55%;
+    /* height: 5200px; */
+    /* border: 2px solid; */
+}
+.about{
+    display: flex;
+    justify-content: center;
+}
+.about>p{
+    margin-top: 70px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    letter-spacing: 7px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.para-container-1>p{
+    margin: 30px 0px;
+    justify-content: center;
+    line-height: 30px;
+    font-size: medium;
+}
+.para-container-2>p{
+    margin: 50px 0px;
+    justify-content: center;
+    line-height: 30px;
+    font-size: medium;
+
+}
+.para-container-3>p{
+    padding: 10px;
+    margin: 0px 0px;
+    justify-content: center;
+    line-height: 30px;
+    font-size: medium;
+    border-left: 4px solid rgba(0, 0, 0, 0.621);
+    padding-left: 10px;
+    background-color: rgba(173, 216, 230, 0.087);
+}
+.image-container>img{
+    margin-top: 60px;
+    width: 100%;
+    filter: grayscale(50%);
+    margin-bottom: 30px;
+}
+.opening>p{
+    line-height: 20px;
+    font-size: 1rem ;
+    padding-left: 20px;
+    font-size: large;
+}
+.adress>p{
+    line-height: 60px;
+    font-size: 1rem ;
+    padding-left: 20px;
+    font-size: large;
+}
+.menu{
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+}
+.menu>p{
+    margin-top: 40px ;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 7px;
+   
+}
+.menu-container>label{
+    display: inline-block;
+}
+.label-container{
+    display: flex;
+    justify-content: space-around;
+    /* box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); */
+}
+.label-container>label{
+    width: 100%;
+    background-color: rgba(128, 128, 128, 0.253);
+    display: inline-block;
+    padding: 10px;
+    margin-top: 40px;
+    text-align: center;
+}
+.label-container>label:hover{
+    background-color: rgba(0, 0, 0, 0.438);
+    cursor: pointer;
+}
+.eat-container{
+    margin-top: 40px;
+    padding-left: 30px;
+    display: none;
+}
+.eat-container>div{
+    padding: 10px;
+    line-height: 50px;
+    font-size: 1.2rem ;
+}
+#eat{
+    display: none;
+}
+.drink-container{
+    /* margin-top: 0px; */
+    padding-left: 30px;
+    display: none;
+}
+.drink-container>div{
+    padding: 10px;
+    line-height: 50px;
+    font-size: 1.2rem ;
+}
+#drink{
+    display: none;
+}
+#eat:checked~.eat-container{
+    display: block;
+}
+#drink:checked~.drink-container{
+    display: block;
+}
+.image-container-2>img{
+    width: 100%;
+    margin-top: 30px;
+    filter: grayscale(50%);
+}
+.menu-container{
+    margin-bottom: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.where-container{
+    display: flex;
+    justify-content: center;
+}
+.where-container>p{
+    background-color: black;
+    color: white;
+    margin-top: 30px;
+    padding: 10px;
+    font-weight: 400px;
+    letter-spacing: 8px;
+    font-size: 1.5rem;
+}
+.adress{
+    margin-top: 50px;
+    display: flex;
+}
+.adress>p{
+    font-size: 1.3rem;
+}
+.image-container-3>img{
+    width: 100%;
+    filter: grayscale(50%);
+    margin-top: 20px;
+
+}
+.adress-para{
+    margin-top: 30px;
+    width: 100%;
+    font-size: 1.2rem;
+}
+.adress-para>p>span{
+    background-color: black;
+    color: white;
+}
+.reserve>p{
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+.form-container{
+    margin-top: 20px;
+}
+.form-container>input{
+    width: 100%;
+    padding: 20px;
+    margin: 10px 0px;
+    font-size: 1.2rem;
+    font-weight: 400px;
+}
+.send{
+    display: flex;
+}
+.send>p{
+    margin-top: 30px;
+    padding:20px;
+    background-color: black;
+    color: white;
+    margin-left: 10px;
+   
+}
+.footer{
+    margin-top: 20px;
+    background-color: rgba(173, 216, 230, 0.354);
+    padding: 100px;
+    text-align: center;
+}
+@media screen and (max-width:577px) {
+   .bg-container>.text-container{
+    font-size: 3rem;
+    line-height: 70px;
+   } 
+   .bg-container>.text-container-2{
+    bottom: 30px;
+    left: 60px;
+    font-size: 0.5rem;
+   }
+   .bg-container>.text-container-3{
+    bottom: 5px;
+    right: 80px;
+   }
+   .bg-container{
+    height: 60%;
+   }
+   .main-container>.main{
+    width: 90%;
+   }
+}
